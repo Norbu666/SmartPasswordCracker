@@ -1,0 +1,10 @@
+target           rank rule               |    ours    naive    JtR64 |  ours s  @JtR ord  @JtR nai
+----------------------------------------------------------------------------------------------------
+password            0 identity           |       1        1        1 |   0.005      0.11      0.12
+iloveyou            1 identity           |     288      490        2 |   0.007      0.12      0.10
+password1           0 append_digit       |       2        3     5001 |   0.003      0.10      0.12
+letmein1            2 append_digit       |     587      981     5003 |   0.007      0.12      0.10
+Summer              5 capitalize_first   |    1426     2445     3006 |   0.012      0.12      0.10
+coffee1            25 append_digit       |    7237    12215     5026 |   0.045      0.11      0.11
+magic1            100 append_digit       |   28098    48842     5101 |   0.162      0.17      0.17
+
